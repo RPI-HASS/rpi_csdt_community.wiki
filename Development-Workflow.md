@@ -5,11 +5,11 @@ If this is your first time developing with us, please review the [Django Tutoria
 
 When developing software for CSnap or the CSDT Community Site, you should follow this process:
   1. [Update your fork/create a fork of the CSDT Community Site](https://help.github.com/articles/fork-a-repo/)
-  2. [Identify the issue you are fixing in the bug tracker; take ownership of it](https://github.com/CSnap/rpi_csdt_community/issues)
-  3. [Setup the development environment](https://github.com/CSnap/rpi_csdt_community/wiki/Setting-up-for-Development)
+  2. [Identify the issue you are fixing in the bug tracker; take ownership of it](https://github.com/RPI-HASS/rpi_csdt_community/issues)
+  3. [Setup the development environment](https://github.com/RPI-HASS/rpi_csdt_community/wiki/Setting-up-for-Development)
   4. [Make a branch for this particular fix](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches)
   4. Fix it.
-  5. [Make a pull request](https://github.com/CSnap/rpi_csdt_community/wiki/Development-Workflow#pull-requests)
+  5. [Make a pull request](https://github.com/RPI-HASS/rpi_csdt_community/wiki/Development-Workflow#pull-requests)
 
 The commands for that flow are:
 ```shell
@@ -24,7 +24,7 @@ git checkout master
 ```
 
 ## Testing
-You should test your changes before making a pull request. The commands for that assuming you're using [the vagrant setup](https://github.com/CSnap/rpi_csdt_community/wiki/Setting-up-for-Development): 
+You should test your changes before making a pull request. The commands for that assuming you're using [the vagrant setup](https://github.com/RPI-HASS/rpi_csdt_community/wiki/Setting-up-for-Development): 
 ```shell
 vagrant up # If not already
 vagrant ssh # Access vagrant box
@@ -37,7 +37,7 @@ python manage.py migrate # Migrates the database
 
 All pull requests need to be reviewed by someone else unless they can be flagged as urgent due to downtime on the live site. **Do not approve your own pull request without a good reason!**
 
-When you add code, you should be adding tests to verify the code you added. Please view the Django documentation on writing tests, or use the tests in [project_share/tests](https://github.com/CSnap/rpi_csdt_community/tree/master/project_share/tests) as a template.
+When you add code, you should be adding tests to verify the code you added. Please view the Django documentation on writing tests, or use the tests in [project_share/tests](https://github.com/RPI-HASS/rpi_csdt_community/tree/master/project_share/tests) as a template.
 
 ## Doing a code review
 
