@@ -10,7 +10,7 @@
   * Windows & Mac: https://git-scm.com/downloads
     * For windows Make sure C:\Program Files\Git\usr\bin [is in your path variable](http://www.computerhope.com/issues/ch000549.htm)
 * A copy of this repo
-  * git clone https://github.com/CSnap/rpi_csdt_community.git
+  * git clone https://github.com/RPI-HASS/rpi_csdt_community.git
 
 ## Setup
 ```shell
@@ -26,7 +26,7 @@ You should now be able to view the Community Site homepage at http://127.0.0.1:8
 
 When you are done, hit Ctrl+C, and then Ctrl+D to exit.
 
-To start developing read [Development Workflow](https://github.com/CSnap/rpi_csdt_community/wiki/Development-Workflow).
+To start developing read [Development Workflow](https://github.com/RPI-HASS/rpi_csdt_community/wiki/Development-Workflow).
 
 ## Why Vagrant & Virtual Box
 [Vagrant](https://www.vagrantup.com/) is a tool that works in conjunction with [Virtual Box](https://www.virtualbox.org/wiki/VirtualBox) to help manage development environments that are more complex than an editor and compiler. For this project we need to setup Python, Node, and PostgreSQL. To help simplify this process, we will use Vagrant. There is [an excellent tutorial for vagrant here](https://www.vagrantup.com/docs/getting-started/).
